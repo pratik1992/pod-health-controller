@@ -1,0 +1,4 @@
+## Append samples of your project ##
+resources:
+- podhealth_v1alpha1_podhealthpolicy.yaml
+# +kubebuilder:scaffold:manifestskustomizesamples
