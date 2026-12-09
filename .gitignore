@@ -1,3 +1,19 @@
 /bin/
 /cover.out
 *.test
+=======
+# Go
+*.exe
+*.test
+*.out
+/vendor/
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+
+# Generated binaries
+/bin/
